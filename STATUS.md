@@ -15,3 +15,7 @@ Validar fluxo local e responsividade, alinhar UI com referência Wordle, impleme
 Separados index.html, style.css, cards.js e game.js. Cabeçalho com marca e ponto azul, seta de regresso, ajuda em diálogo nativo, foco de navegação e cartões com superfícies discretas. 120 cartas preservadas. Consultados GAME_CONTRACT e GAME_UI_STANDARD do OS. Ainda falta validar visualmente contra a referência Wordle, copiar assets oficiais, testar execução e implementar online autoritativo e Party Mode. Não integrado no OS.
 
 Atualização de conteúdo: 100 cartas engraçadas + 100 cartas sem filtro (+18), total 200. Sem duplicados exatos dentro de cada baralho. Testes de browser pendentes.
+
+
+## Revisão 32 · Base 7b6297b
+Nova configuração responsiva com nomes em grelha, conta de convidado e confirmação de saída. Interface PT-PT com tipo de letra local, foco e movimento reduzido. Teste local em Chromium a 390×844, 844×390 e 1280×800, abertura de partida sem erros JavaScript. Validação em hardware físico e online pendentes. Integração no OS tratada separadamente.
