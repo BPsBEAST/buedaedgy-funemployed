@@ -19,3 +19,7 @@ Atualização de conteúdo: 100 cartas engraçadas + 100 cartas sem filtro (+18)
 
 ## Revisão 32 · Base 7b6297b
 Nova configuração responsiva com nomes em grelha, conta de convidado e confirmação de saída. Interface PT-PT com tipo de letra local, foco e movimento reduzido. Teste local em Chromium a 390×844, 844×390 e 1280×800, abertura de partida sem erros JavaScript. Validação em hardware físico e online pendentes. Integração no OS tratada separadamente.
+
+## v0.4.0 · OS v34 · base 21262bf
+
+Seleção reversível de qualificações. Online com mãos privadas, apresentações orais ou escritas, baralhos e escolha do recrutador. Testada uma ronda com três clientes e uma partida completa no motor. Chromium local a 390×844, 844×390 e 1280×800. A entrada online autónoma remete para a Biblioteca do OS. Serviços, salas e testes multicliente no OS, com transporte simulado e motor real. Falta validar em dispositivos físicos.
