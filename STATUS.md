@@ -1,14 +1,12 @@
-# Funemployed — v0.1.0
+# Funemployed — v0.2.0
 
-Protótipo local em index.html. 3–12 jogadores, quatro qualificações por candidato, 24 profissões, 60 qualificações, 3/6/12 rondas, recrutador rotativo e classificação com empates.
+Modo local 3–12 jogadores; 24 profissões; 120 qualificações originais em dois baralhos (Engraçadas e Sem filtro +18), seleção individual ou combinada. Baralho engraçado por defeito. Quatro cartas por candidato, uma ou duas voltas completas de recrutadores, ordem inicial aleatória, temporizador 30/60/90 segundos ou ilimitado (aviso visual, sem terminar automaticamente), classificação com empates. Distribuição sem duplicados na ronda e reaproveitamento das cartas restantes entre rondas. Cartas responsivas e animadas, saída com confirmação.
 
-## Estado
-- Implementação inicial criada; testes de execução e dispositivos ainda não realizados.
-- Interface provisória Obsidian Sapphire; falta validar contra Wordle aprovado, incorporar fontes locais, cabeçalho, favicon e motion system oficiais.
-- Falta separar motor, UI, conteúdo e estilos; adicionar testes automatizados.
-- Falta ampliar baralhos temáticos, opção +18 e modo online conforme GAME_CONTRACT do OS.
-- Party Mode planeado, não implementado.
-- Não integrado no OS; nenhuma alteração Supabase.
+## Validação pendente
+- Alterações guardadas no GitHub; testes de execução e dispositivos ainda não realizados.
+- Interface provisória: falta comparar com Wordle aprovado e incorporar fontes locais, favicon e motion system oficiais.
+- Separar motor, UI, conteúdo e estilos e adicionar testes automatizados.
+- Online e Party Mode não implementados; OS e Supabase não alterados.
 
 ## Próximo passo
-Validar fluxo local e responsividade, alinhar UI com referência Wordle, expandir conteúdo original, implementar adaptador online após revisão do contrato. Só integrar no OS após aprovação explícita.
+Validar fluxo local e responsividade, alinhar UI com referência Wordle, implementar adaptador online após revisão do contrato. Integrar no OS apenas após aprovação explícita.
