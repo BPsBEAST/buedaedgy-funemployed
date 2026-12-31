@@ -1,4 +1,4 @@
-# Funemployed — v0.2.0
+# Funemployed — v0.3.0
 
 Modo local 3–12 jogadores; 24 profissões; 120 qualificações originais em dois baralhos (Engraçadas e Sem filtro +18), seleção individual ou combinada. Baralho engraçado por defeito. Quatro cartas por candidato, uma ou duas voltas completas de recrutadores, ordem inicial aleatória, temporizador 30/60/90 segundos ou ilimitado (aviso visual, sem terminar automaticamente), classificação com empates. Distribuição sem duplicados na ronda e reaproveitamento das cartas restantes entre rondas. Cartas responsivas e animadas, saída com confirmação.
 
@@ -10,3 +10,6 @@ Modo local 3–12 jogadores; 24 profissões; 120 qualificações originais em do
 
 ## Próximo passo
 Validar fluxo local e responsividade, alinhar UI com referência Wordle, implementar adaptador online após revisão do contrato. Integrar no OS apenas após aprovação explícita.
+
+## v0.3.0
+Separados index.html, style.css, cards.js e game.js. Cabeçalho com marca e ponto azul, seta de regresso, ajuda em diálogo nativo, foco de navegação e cartões com superfícies discretas. 120 cartas preservadas. Consultados GAME_CONTRACT e GAME_UI_STANDARD do OS. Ainda falta validar visualmente contra a referência Wordle, copiar assets oficiais, testar execução e implementar online autoritativo e Party Mode. Não integrado no OS.
