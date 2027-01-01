@@ -23,3 +23,7 @@ Nova configuração responsiva com nomes em grelha, conta de convidado e confirm
 ## v0.4.0 · OS v34 · base 21262bf
 
 Seleção reversível de qualificações. Online com mãos privadas, apresentações orais ou escritas, baralhos e escolha do recrutador. Testada uma ronda com três clientes e uma partida completa no motor. Chromium local a 390×844, 844×390 e 1280×800. A entrada online autónoma remete para a Biblioteca do OS. Serviços, salas e testes multicliente no OS, com transporte simulado e motor real. Falta validar em dispositivos físicos.
+
+## OS v41 · 01/01/2027 · base 25bb7de
+
+Uma ou duas voltas completas de recrutador. O contador online apresenta o total de rondas do servidor. Tempo de 30, 60 ou 90 segundos. Motor e sala partilhados no OS. Teste de partida completa no motor e interface móvel em Chromium com transporte simulado. Falta validar em duas redes reais.

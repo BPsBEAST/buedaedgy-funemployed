@@ -55,7 +55,7 @@ function onlineInterview(d,controls){
  remoteControls=controls;phase='online';
  players=d.players.map((p,i)=>({name:p.name,score:d.scores[i]}));
  const name=i=>esc(players[i].name),mine=d.current===d.side,judge=d.judge===d.side;
- const intro='<small>Ronda '+(d.round+1)+' / '+players.length+'</small><h1>'+esc(d.job)+'</h1><p>Recrutador · '+name(d.judge)+'</p>';
+ const intro='<small>Ronda '+(d.round+1)+' / '+(d.rounds??players.length)+'</small><h1>'+esc(d.job)+'</h1><p>Recrutador · '+name(d.judge)+'</p>';
  const act=(action,data={})=>controls.send('action',{action,...data});
  const pitches=Object.entries(d.pitches).map(([i,text])=>'<div class="pitch"><strong>'+name(i)+'</strong><p>'+esc(text||'Apresentação oral')+'</p>'+(judge&&d.phase==='judge'?'<button data-hire="'+i+'">Contratar '+name(i)+'</button>':'')+'</div>').join('');
  if(d.phase==='interview'){
